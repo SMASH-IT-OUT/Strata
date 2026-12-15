@@ -48,3 +48,11 @@ The owner hands work to two Claude agents by a short name. The three names on ea
 with no GT task yet, add the label `agent: Claude-2`. Ace works the same way with `Claude-1`. Do not start an item
 that belongs to the other agent. Full rules:
 [two-claude-projects.md](https://github.com/SMASH-IT-OUT/GT/blob/main/docs/two-claude-projects.md) in GT.
+
+## Credit reset rule (owner Smash, 9 Dec 2026; applies to every project)
+
+- Credits reset every Tuesday 21:00 AWST (13:00 UTC). Smash usually spends credits on Tuesdays before the reset.
+- Before the reset: when Smash asks to use up credits, work hard and in parallel so the credit is used.
+- At the reset: pause every task started before 21:00 AWST at once, and send Smash one phone notification listing them and asking which to restart.
+- Never keep running pre-reset work after the reset without Smash's yes. Wasting credits just after a reset has happened twice and must not happen again.
+- All times in AWST. Short replies, 1-2 lines.
